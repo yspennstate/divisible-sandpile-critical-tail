@@ -1,5 +1,7 @@
 # The divisible sandpile odometer at the critical lower tail
 
+Zenodo: [doi:10.5281/zenodo.24199987](https://doi.org/10.5281/zenodo.24199987) (all versions).
+
 Yitzchak Shmalo
 
 The paper (`main.tex`, `main.pdf`) treats the endpoint gamma = d/2 that is excluded in Theorem 1.3(iii)(b) of A. Bou-Rabee and C. Panagiotis, *Quantitative explosion and percolation of the divisible sandpile* (arXiv:2609.02829).
