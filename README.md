@@ -4,7 +4,7 @@ Zenodo: [doi:10.5281/zenodo.24199987](https://doi.org/10.5281/zenodo.24199987) (
 
 Yitzchak Shmalo
 
-The paper (`main.tex`, `main.pdf`) treats the endpoint gamma = d/2 that is excluded in Theorem 1.3(iii)(b) of A. Bou-Rabee and C. Panagiotis, *Quantitative explosion and percolation of the divisible sandpile* (arXiv:2609.02829).
+The paper (`main.tex`, [`main.pdf`](main.pdf)) treats the endpoint gamma = d/2 that is excluded in Theorem 1.3(iii)(b) of A. Bou-Rabee and C. Panagiotis, *Quantitative explosion and percolation of the divisible sandpile* (arXiv:2609.02829).
 
 Let d >= 5 and let P be the transition operator of simple random walk on Z^d. For i.i.d. centered scenery eta, the synchronous odometer is
 
